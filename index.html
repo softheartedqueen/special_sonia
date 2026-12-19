@@ -1,0 +1,397 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sonia | My Forever Sister</title>
+
+<style>
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+
+body{
+ height:100vh;
+ overflow:hidden;
+ font-family:Georgia,serif;
+ color:white;
+ background:#102638;
+}
+
+.screen{
+ display:none;
+ width:100%;
+ height:100vh;
+ height:100svh;
+ padding:20px;
+ align-items:center;
+ justify-content:center;
+ flex-direction:column;
+ position:relative;
+ overflow:hidden;
+ text-align:center;
+ background:linear-gradient(135deg,#102b46,#246477,#b18b5b);
+}
+
+.screen.active{display:flex}
+
+.content{
+ width:100%;
+ max-width:680px;
+ display:flex;
+ align-items:center;
+ flex-direction:column;
+ gap:17px;
+ z-index:2;
+}
+
+h1{
+ font-size:clamp(32px,8vw,57px);
+ color:#fff1d0;
+ text-shadow:0 0 20px #e9c58a;
+}
+
+h2{
+ font-size:clamp(22px,5vw,32px);
+ color:#f9db9e;
+}
+
+p{
+ font-size:clamp(15px,3.5vw,19px);
+ line-height:1.65;
+}
+
+.big{font-size:55px}
+
+.card{
+ width:95%;
+ max-width:560px;
+ padding:23px;
+ border:1px solid #e9cf9b80;
+ border-radius:20px;
+ background:#ffffff17;
+ backdrop-filter:blur(9px);
+ box-shadow:0 0 25px #061d2d55;
+}
+
+button{
+ padding:12px 23px;
+ border-radius:30px;
+ border:1px solid #f5d99e;
+ background:#e5c18b25;
+ color:white;
+ font-size:15px;
+ cursor:pointer;
+ transition:.3s;
+}
+
+button:hover{
+ background:#f2d39c;
+ color:#17344a;
+ transform:scale(1.06);
+}
+
+.nav{
+ display:flex;
+ flex-wrap:wrap;
+ justify-content:center;
+ gap:10px;
+}
+
+.gold{
+ color:#ffe2a3;
+ text-shadow:0 0 14px #f2cf82;
+}
+
+.floating{
+ position:fixed;
+ bottom:-45px;
+ z-index:1;
+ pointer-events:none;
+ animation:floatUp linear forwards;
+}
+
+@keyframes floatUp{
+ 0%{transform:translateY(0) rotate(0);opacity:0}
+ 15%{opacity:.85}
+ 100%{transform:translateY(-115vh) rotate(100deg);opacity:0}
+}
+
+.line{
+ width:100px;
+ height:2px;
+ background:linear-gradient(90deg,transparent,#f4d49a,transparent);
+}
+
+@media(max-height:680px){
+ .content{gap:9px}
+ .card{padding:12px}
+ .big{font-size:37px}
+ p{font-size:14px}
+ button{padding:9px 16px}
+}
+</style>
+</head>
+
+<body>
+
+<!-- 1 WELCOME -->
+<section class="screen active">
+<div class="content">
+ <div class="big">🌙 ⭐ ✨</div>
+ <p>A Little World Created With Care</p>
+ <h1>SONIA</h1>
+ <div class="line"></div>
+ <h2>My Forever Sister 💙</h2>
+ <p>Someone wonderful deserves something wonderful.</p>
+ <button onclick="go(1)">Enter Your World ✨</button>
+</div>
+</section>
+
+<!-- 2 INTRODUCTION -->
+<section class="screen">
+<div class="content">
+ <div class="big">👑</div>
+ <h1>Hey Sonia!</h1>
+ <div class="card">
+  <h2>Welcome, Beautiful Soul</h2>
+  <p>This little website is specially created for you.</p>
+  <p>A place filled with smiles, memories, lovely wishes and beautiful surprises.</p>
+  <p class="gold">You Are Truly Special!</p>
+ </div>
+ <div class="nav">
+  <button onclick="go(0)">Back</button>
+  <button onclick="go(2)">Next ➜</button>
+ </div>
+</div>
+</section>
+
+<!-- 3 SISTER BOND -->
+<section class="screen">
+<div class="content">
+ <div class="big">🌷</div>
+ <h1>My Sister, My Treasure</h1>
+ <div class="card">
+  <h2>A Sister Like You</h2>
+  <p>A sister is a beautiful blessing in life.</p>
+  <p>Someone to share laughter with, make memories with and support through every season.</p>
+  <p>And I am grateful to have you as my sister.</p>
+ </div>
+ <div class="nav">
+  <button onclick="go(1)">Back</button>
+  <button onclick="go(3)">Next ➜</button>
+ </div>
+</div>
+</section>
+
+<!-- 4 COMPLIMENTS -->
+<section class="screen">
+<div class="content">
+ <div class="big">🌟</div>
+ <h1>Things About You</h1>
+ <div class="card">
+  <h2>Dear Sonia 💙</h2>
+  <p>✨ Your smile makes moments brighter.</p>
+  <p>🌷 Your kindness makes a difference.</p>
+  <p>🌙 Your presence makes memories special.</p>
+  <p>👑 You deserve respect and happiness.</p>
+  <p class="gold">Never Stop Being Yourself!</p>
+ </div>
+ <div class="nav">
+  <button onclick="go(2)">Back</button>
+  <button onclick="go(4)">Next ➜</button>
+ </div>
+</div>
+</section>
+
+<!-- 5 MEMORY WORLD -->
+<section class="screen">
+<div class="content">
+ <div class="big">📸</div>
+ <h1>Our Memory World</h1>
+ <div class="card">
+  <h2>Little Moments, Forever Memories</h2>
+  <p>Every picture tells a story.</p>
+  <p>Every memory holds a beautiful moment.</p>
+  <p>And every laugh becomes a treasure.</p>
+  <p>📷 Your favourite pictures can be added here!</p>
+ </div>
+ <div class="nav">
+  <button onclick="go(3)">Back</button>
+  <button onclick="go(5)">Next ➜</button>
+ </div>
+</div>
+</section>
+
+<!-- 6 SECRET MESSAGE -->
+<section class="screen">
+<div class="content">
+ <div class="big">✉️</div>
+ <h1>A Secret Letter</h1>
+ <div class="card">
+  <h2>Open This Message</h2>
+  <p id="secret">There is a little message waiting just for you.</p>
+  <button onclick="showSecret()">Open My Letter 💌</button>
+ </div>
+ <div class="nav">
+  <button onclick="go(4)">Back</button>
+  <button onclick="go(6)">Next ➜</button>
+ </div>
+</div>
+</section>
+
+<!-- 7 SPECIAL WISHES -->
+<section class="screen">
+<div class="content">
+ <div class="big">🌸</div>
+ <h1>My Wishes For You</h1>
+ <div class="card">
+  <h2>For My Lovely Sister</h2>
+  <p>May you always find happiness in little things.</p>
+  <p>May every challenge make you stronger.</p>
+  <p>May your dreams grow bigger and brighter.</p>
+  <p>May you always be surrounded by good people.</p>
+ </div>
+ <div class="nav">
+  <button onclick="go(5)">Back</button>
+  <button onclick="go(7)">Next ➜</button>
+ </div>
+</div>
+</section>
+
+<!-- 8 DUA -->
+<section class="screen">
+<div class="content">
+ <div class="big">🤲 🌙</div>
+ <h1 class="gold">A Special Dua</h1>
+ <div class="card">
+  <h2>May Allah Bless You</h2>
+  <p>May Allah fill your heart with peace, your life with happiness and your future with success.</p>
+  <p>May He protect you from every difficulty, guide your steps and bless you with countless opportunities.</p>
+  <p>May all your beautiful dreams come true.</p>
+  <h2 class="gold">Ameen! 🤍</h2>
+ </div>
+ <div class="nav">
+  <button onclick="go(6)">Back</button>
+  <button onclick="go(8)">Next ➜</button>
+ </div>
+</div>
+</section>
+
+<!-- 9 STAR MESSAGE -->
+<section class="screen">
+<div class="content">
+ <div class="big">🌌 ⭐</div>
+ <h1>Your Own Galaxy</h1>
+ <div class="card">
+  <h2>You Are A Shining Star</h2>
+  <p>Just like stars make the night sky beautiful, some people make life brighter.</p>
+  <p>Keep believing in yourself, keep growing and keep shining.</p>
+  <h2 class="gold">The World Needs Your Sparkle!</h2>
+ </div>
+ <div class="nav">
+  <button onclick="go(7)">Back</button>
+  <button onclick="go(9)">Next ➜</button>
+ </div>
+</div>
+</section>
+
+<!-- 10 SURPRISE -->
+<section class="screen">
+<div class="content">
+ <div class="big">🎁</div>
+ <h1>A Little Surprise</h1>
+ <div class="card">
+  <h2>Something Special For Sonia</h2>
+  <p id="gift">A surprise is waiting for you!</p>
+  <button onclick="openGift()">Reveal My Surprise 🎀</button>
+ </div>
+ <div class="nav">
+  <button onclick="go(8)">Back</button>
+  <button onclick="go(10)">Next ➜</button>
+ </div>
+</div>
+</section>
+
+<!-- 11 CELEBRATION -->
+<section class="screen">
+<div class="content">
+ <div class="big">🎉 🌟</div>
+ <h1>A Celebration For You</h1>
+ <div class="card">
+  <h2>Keep Smiling, Sonia!</h2>
+  <p>May your days be full of laughter.</p>
+  <p>May your journey be full of wonderful opportunities.</p>
+  <p>May every new chapter bring something beautiful.</p>
+  <h2 class="gold">You Deserve The Best! 💙</h2>
+  <button onclick="celebrate()">Celebrate! ✨</button>
+ </div>
+ <div class="nav">
+  <button onclick="go(9)">Back</button>
+  <button onclick="go(11)">Final Page ➜</button>
+ </div>
+</div>
+</section>
+
+<!-- 12 FINAL -->
+<section class="screen">
+<div class="content">
+ <div class="big">🌙 💙 ⭐</div>
+ <h1>Forever My Sister</h1>
+ <div class="card">
+  <h2>SONIA</h2>
+  <p>This little world was made to remind you how special you are.</p>
+  <p>Thank you for being a wonderful part of my life.</p>
+  <h2 class="gold">Stay Blessed, Stay Happy!</h2>
+  <p>With lots of prayers and best wishes. 🌷</p>
+ </div>
+ <button onclick="go(0)">Return To Beginning 🏡</button>
+</div>
+</section>
+
+<script>
+let current=0;
+const screens=document.querySelectorAll('.screen');
+
+function go(n){
+ screens[current].classList.remove('active');
+ current=n;
+ screens[current].classList.add('active');
+}
+
+function showSecret(){
+ document.getElementById('secret').innerHTML=
+ "Dear Sonia, no matter how busy life gets, you will always be an important part of my world. I wish you endless happiness and success. 💙";
+}
+
+function openGift(){
+ document.getElementById('gift').innerHTML=
+ "Your gift is a reminder that you are loved, appreciated and always remembered. Keep shining, Sonia! 🌟";
+}
+
+function createFloating(){
+ const symbols=['⭐','✨','🌸','🦋','🌙','🌟'];
+ const el=document.createElement('div');
+ el.className='floating';
+ el.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+ el.style.left=Math.random()*96+'vw';
+ el.style.fontSize=(17+Math.random()*18)+'px';
+ el.style.animationDuration=(9+Math.random()*6)+'s';
+ document.body.appendChild(el);
+ setTimeout(()=>el.remove(),16000);
+}
+
+setInterval(createFloating,1200);
+
+function celebrate(){
+ for(let i=0;i<12;i++){
+  setTimeout(createFloating,i*160);
+ }
+}
+</script>
+
+</body>
+</html>
